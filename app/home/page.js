@@ -30,7 +30,7 @@ return(
     <div className="min-h-screen flex justify-center items-center bg-amber-500">
       <div className="bg-white flex flex-col shadow-2xl rounded-2xl p-10  w-[500px]  hover:scale-[1.02]">
         <h1 className="text-3xl font-bold text-center text-amber-700 mb-6">
-        Order
+        Place the Order
         </h1>
            <input
        placeholder="Name"
